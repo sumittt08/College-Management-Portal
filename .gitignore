@@ -1,0 +1,15 @@
+# --- Ignore React Junk ---
+node_modules/
+build/
+.env
+
+# --- Ignore .NET Junk ---
+bin/
+obj/
+.vs/
+*.user
+appsettings.Development.json
+
+# --- Ignore System Junk ---
+.DS_Store
+Thumbs.db
